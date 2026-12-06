@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="French Restaurant cover" width="100%" />
+<img src="assets/French-Restaurant-cover-rounded.png" alt="French Restaurant cover" width="100%" />
 
 # French Restaurant
 
