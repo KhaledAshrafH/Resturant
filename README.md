@@ -4,7 +4,7 @@
 
 # French Restaurant
 
-**A two-page restaurant site in HTML, CSS and a little JavaScript: a full-screen hero whose "Learn More" button loads the story with Ajax, and a "Book a Visit" form for guests, time, date and payment.**
+**Restaurant site in HTML, CSS and a little JavaScript: a full-screen hero whose "Learn More" button loads the story with Ajax, and a "Book a Visit" form for guests, time, date and payment.**
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
